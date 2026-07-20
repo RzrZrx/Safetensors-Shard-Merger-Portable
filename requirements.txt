@@ -1,0 +1,5 @@
+flask
+safetensors
+torch
+psutil
+numpy
