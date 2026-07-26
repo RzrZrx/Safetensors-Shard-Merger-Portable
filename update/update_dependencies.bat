@@ -1,4 +1,7 @@
 @echo off
+setlocal
+cd /d "%~dp0"
+
 echo -
 echo This will try to update all python dependencies.
 echo -

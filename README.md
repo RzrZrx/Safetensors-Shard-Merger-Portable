@@ -42,6 +42,12 @@ update\update_dependencies.bat
 
 ---
 
+## Administrator Privileges
+
+All `.bat` scripts (`setup.bat`, `run.bat`, `update_dependencies.bat`) are configured to explicitly set their working directory to their own location. This ensures they will not mistakenly install files to or run from `C:\Windows\System32` if you right-click and select **Run as administrator**.
+
+---
+
 ## Project Structure
 
 ```
